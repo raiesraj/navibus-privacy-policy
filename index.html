@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de Confidentialité – NaviBus</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal: #00BCD4;
+    --teal-dark: #0097A7;
+    --teal-light: #E0F7FA;
+    --orange: #FF7A00;
+    --orange-light: #FFF3E0;
+    --white: #ffffff;
+    --gray-50: #F8FAFB;
+    --gray-100: #EEF2F5;
+    --gray-400: #94A3B8;
+    --gray-600: #475569;
+    --gray-800: #1E293B;
+    --gray-900: #0F172A;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--gray-50);
+    color: var(--gray-800);
+    line-height: 1.7;
+  }
+
+  /* HEADER */
+  header {
+    background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 60%, #26C6DA 100%);
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 50%;
+  }
+
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -40px;
+    width: 250px; height: 250px;
+    background: rgba(255,122,0,0.12);
+    border-radius: 50%;
+  }
+
+  .header-inner {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 56px 24px 48px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .logo-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .bus-icon {
+    width: 52px; height: 52px;
+    background: white;
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    font-size: 26px;
+  }
+
+  .logo-text {
+    font-family: 'Sora', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: -0.5px;
+  }
+
+  .logo-text span { color: var(--orange); }
+
+  h1 {
+    font-family: 'Sora', sans-serif;
+    font-size: clamp(24px, 5vw, 36px);
+    font-weight: 700;
+    color: white;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    color: rgba(255,255,255,0.85);
+    font-size: 15px;
+    font-weight: 300;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: white;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin-top: 16px;
+    backdrop-filter: blur(8px);
+  }
+
+  /* MAIN */
+  main {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  /* INTRO CARD */
+  .intro-card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px 32px;
+    margin-bottom: 32px;
+    border-left: 4px solid var(--teal);
+    box-shadow: 0 2px 20px rgba(0,188,212,0.08);
+  }
+
+  .intro-card p {
+    color: var(--gray-600);
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  /* SECTION CARDS */
+  .section-card {
+    background: white;
+    border-radius: 20px;
+    padding: 32px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.05);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+    animation: fadeUp 0.5s ease both;
+  }
+
+  .section-card:hover {
+    box-shadow: 0 6px 32px rgba(0,188,212,0.12);
+    transform: translateY(-2px);
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .section-card:nth-child(1) { animation-delay: 0.05s; }
+  .section-card:nth-child(2) { animation-delay: 0.10s; }
+  .section-card:nth-child(3) { animation-delay: 0.15s; }
+  .section-card:nth-child(4) { animation-delay: 0.20s; }
+  .section-card:nth-child(5) { animation-delay: 0.25s; }
+  .section-card:nth-child(6) { animation-delay: 0.30s; }
+  .section-card:nth-child(7) { animation-delay: 0.35s; }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .section-num {
+    width: 38px; height: 38px;
+    background: var(--teal-light);
+    color: var(--teal-dark);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+
+  .section-icon {
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .icon-orange { background: var(--orange-light); }
+  .icon-teal   { background: var(--teal-light); }
+  .icon-blue   { background: #EFF6FF; }
+  .icon-green  { background: #F0FDF4; }
+  .icon-purple { background: #FAF5FF; }
+  .icon-red    { background: #FFF1F2; }
+
+  h2 {
+    font-family: 'Sora', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--gray-900);
+  }
+
+  p, li {
+    color: var(--gray-600);
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  ul {
+    padding-left: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  ul li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  ul li::before {
+    content: '→';
+    color: var(--teal);
+    font-weight: 600;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  /* HIGHLIGHT BOX */
+  .highlight {
+    background: var(--teal-light);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-top: 14px;
+    font-size: 14px;
+    color: var(--teal-dark);
+    font-weight: 500;
+  }
+
+  /* CONTACT CARD */
+  .contact-card {
+    background: linear-gradient(135deg, var(--gray-900) 0%, #1a3a4a 100%);
+    border-radius: 20px;
+    padding: 36px 32px;
+    margin-top: 32px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .contact-card::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 180px; height: 180px;
+    background: rgba(0,188,212,0.12);
+    border-radius: 50%;
+  }
+
+  .contact-card h2 {
+    color: white;
+    margin-bottom: 6px;
+  }
+
+  .contact-card > p {
+    color: rgba(255,255,255,0.6);
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+
+  .contact-items {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 14px 18px;
+  }
+
+  .contact-item-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .contact-item-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 2px;
+  }
+
+  .contact-item-value {
+    font-size: 15px;
+    color: white;
+    font-weight: 500;
+  }
+
+  .contact-item-value a {
+    color: var(--teal);
+    text-decoration: none;
+  }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    color: var(--gray-400);
+    font-size: 13px;
+    border-top: 1px solid var(--gray-100);
+    max-width: 820px;
+    margin: 0 auto;
+  }
+
+  footer strong { color: var(--teal-dark); }
+
+  /* RESPONSIVE */
+  @media (max-width: 600px) {
+    .header-inner { padding: 36px 20px 32px; }
+    .section-card { padding: 24px 20px; }
+    main { padding: 28px 16px 60px; }
+    .contact-card { padding: 28px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo-row">
+      <div class="bus-icon">🚌</div>
+      <div class="logo-text">Navi<span>Bus</span></div>
+    </div>
+    <h1>Politique de<br>Confidentialité</h1>
+    <p class="subtitle">Comment nous protégeons vos données personnelles</p>
+    <div class="badge">📅 Dernière mise à jour : 27 mars 2026</div>
+  </div>
+</header>
+
+<main>
+
+  <div class="intro-card">
+    <p>NaviBus s'engage à protéger la vie privée de ses utilisateurs. Cette politique explique quelles informations nous collectons, comment nous les utilisons et quels droits vous avez sur vos données lorsque vous utilisez notre application de réservation de billets de bus.</p>
+  </div>
+
+  <!-- 1 -->
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-icon icon-orange">📋</div>
+      <h2>1. Informations collectées</h2>
+    </div>
+    <p>Nous collectons les informations que vous nous fournissez directement lors de la création d'un compte ou d'une réservation :</p>
+    <ul>
+      <li>Nom complet et adresse email</li>
+      <li>Numéro de téléphone</li>
+      <li>Pièce d'identité nationale (NNI / CNIB)</li>
+      <li>Coordonnées bancaires pour le paiement</li>
+      <li>Photo de profil (depuis galerie ou caméra, si fournie)</li>
+      <li>Logo d'entreprise (pour les comptes opérateurs/admin)</li>
+    </ul>
+    <div class="highlight">
+      ℹ️ Nous ne collectons pas votre localisation GPS sans votre consentement explicite.
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-icon icon-teal">⚙️</div>
+      <h2>2. Utilisation des informations</h2>
+    </div>
+    <p>Nous utilisons les informations collectées pour :</p>
+    <ul>
+      <li>Traiter vos réservations et paiements</li>
+      <li>Envoyer des confirmations et billets électroniques</li>
+      <li>Gérer votre compte utilisateur ou administrateur</li>
+      <li>Fournir un support client efficace</li>
+      <li>Améliorer nos services et l'expérience utilisateur</li>
+      <li>Respecter nos obligations légales en vigueur</li>
+    </ul>
+  </div>
+
+  <!-- 3 -->
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-icon icon-blue">🔗</div>
+      <h2>3. Partage des données</h2>
+    </div>
+    <p>Nous ne vendons jamais vos données personnelles à des tiers. Vos informations peuvent être partagées uniquement dans les cas suivants :</p>
+    <ul>
+      <li>Avec les opérateurs de bus pour exécuter votre réservation</li>
+      <li>Avec les administrateurs de la plateforme pour la gestion des comptes</li>
+      <li>Avec les autorités compétentes si la loi l'exige</li>
+    </ul>
+  </div>
+
+  <!-- 4 -->
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-icon icon-green">🔒</div>
+      <h2>4. Sécurité des données</h2>
+    </div>
+    <p>Nous mettons en œuvre des mesures de sécurité robustes pour protéger vos informations personnelles :</p>
+    <ul>
+      <li>Chiffrement des données en transit (HTTPS/TLS)</li>
+      <li>Chiffrement des données au repos</li>
+      <li>Accès restreint aux données sensibles</li>
+      <li>Authentification sécurisée par email et mot de passe</li>
+    </ul>
+  </div>
+
+  <!-- 5 -->
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-icon icon-purple">👤</div>
+      <h2>5. Comptes et authentification</h2>
+    </div>
+    <p>NaviBus propose différents niveaux d'accès :</p>
+    <ul>
+      <li><strong>Utilisateurs</strong> – inscription et réservation de billets</li>
+      <li><strong>Opérateurs</strong> – gestion des lignes et horaires de bus</li>
+      <li><strong>Administrateurs</strong> – gestion complète de la plateforme</li>
+    </ul>
+    <div class="highlight">
+      🔐 Chaque compte est protégé par une authentification sécurisée. Ne partagez jamais votre mot de passe.
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-icon icon-orange">⚖️</div>
+      <h2>6. Vos droits</h2>
+    </div>
+    <p>Conformément à la réglementation applicable sur la protection des données, vous disposez des droits suivants :</p>
+    <ul>
+      <li>Accéder à vos données personnelles</li>
+      <li>Corriger des informations inexactes</li>
+      <li>Demander la suppression de votre compte</li>
+      <li>Vous opposer au traitement de vos données</li>
+      <li>Retirer votre consentement à tout moment</li>
+    </ul>
+    <p style="margin-top:14px;">Pour exercer ces droits, contactez-nous à <a href="mailto:confidentialite@navibus.com" style="color:var(--teal-dark);font-weight:500;">confidentialite@navibus.com</a></p>
+  </div>
+
+  <!-- 7 -->
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-icon icon-red">🔄</div>
+      <h2>7. Modifications de cette politique</h2>
+    </div>
+    <p>Nous pouvons mettre à jour cette politique de confidentialité périodiquement. Toute modification importante sera notifiée via l'application ou par email. La date de dernière mise à jour est indiquée en haut de cette page.</p>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact-card">
+    <h2>📬 Nous contacter</h2>
+    <p>Pour toute question relative à la confidentialité de vos données</p>
+    <div class="contact-items">
+      <div class="contact-item">
+        <div class="contact-item-icon">✉️</div>
+        <div>
+          <div class="contact-item-label">Email Confidentialité</div>
+          <div class="contact-item-value"><a href="mailto:confidentialite@navibus.com">confidentialite@navibus.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">🛡️</div>
+        <div>
+          <div class="contact-item-label">Délégué à la Protection des Données</div>
+          <div class="contact-item-value"><a href="mailto:dpo@navibus.com">dpo@navibus.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">📞</div>
+        <div>
+          <div class="contact-item-label">Téléphone</div>
+          <div class="contact-item-value">+226 00 000 000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 <strong>NaviBus</strong>. Tous droits réservés.</p>
+  <p style="margin-top:6px;">Cette politique de confidentialité est conforme aux exigences de Google Play Store et Apple App Store.</p>
+</footer>
+
+</body>
+</html>
